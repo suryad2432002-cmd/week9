@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+.projectTitle {
+    text-align: center;
+    padding: 20px;
+    background-color: #d0c2f5;
+    color:#000000;
+}
+.main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.container {
+    max-width: 700px;
+    margin: 50px ;
+    padding: 50px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.counterBox {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.countText {
+    font-size: 48px;
+    color: #333;
+}
+.buttonContainer {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+.button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #05f599;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.button:hover {
+    background-color: #02ad7a;
+}
+.resetButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #dc3545;
+    cursor: pointer;
+     border: none;
+    border-radius: 4px;
+}
+.resetButton:hover {
+    background-color: #c82333;
+
+}
+ .randomButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.randomButton:hover {
+    background-color: #0056b3;
+}
+.genum {
+    margin-top: 20px;
+}
+.evenNumber {
+    background-color: #20f504;
+    color: #020202;
+    border-radius: 4px;
+    padding: 5px;
+}
+.evenNumber:hover {
+    scale: 1.2;
+}
+.oddNumber {
+    background-color: #f50404;
+    color: #020202;
+    border-radius: 4px;
+    padding: 5px;
+}
+.oddNumber:hover {
+    scale: 1.2;
+}
